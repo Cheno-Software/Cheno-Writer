@@ -1,6 +1,6 @@
 # R-Writer (Rust + Tauri)
 
-A lightweight, paginated desktop word processor built with **Tauri v2** (a small Rust shell around a web-based editor). It opens and saves `.docx`, `.odt` and `.txt` files. Current version: **2.0.0**.
+A lightweight, paginated desktop word processor built with **Tauri v2** (a small Rust shell around a web-based editor). It opens and saves `.docx`, `.odt` and `.txt` files. Current version: **2.1.0**.
 
 ## Project Structure
 - `src-tauri/` — Rust shell, Tauri v2 configuration and bundler settings (`.deb` and AppImage targets)
@@ -17,11 +17,11 @@ Get the latest installer from the **Releases** page of this repository. There is
 **Windows 10 or 11 (64-bit):** download the `.exe` installer and run it.
 
 **Debian 12 or newer (and Ubuntu 22.04 or newer):** download the `.deb` that matches your computer and install it:
-- `R-Writer_2.0.0_amd64.deb` for ordinary Intel/AMD computers
-- `R-Writer_2.0.0_arm64.deb` for ARM computers such as a Raspberry Pi running a 64-bit OS
+- `R-Writer_2.1.0_amd64.deb` for ordinary Intel/AMD computers
+- `R-Writer_2.1.0_arm64.deb` for ARM computers such as a Raspberry Pi running a 64-bit OS
 
 ```bash
-sudo apt install ./R-Writer_2.0.0_amd64.deb
+sudo apt install ./R-Writer_2.1.0_amd64.deb
 ```
 (Use the `arm64` file name on ARM.) R-Writer then appears in your applications menu.
 
