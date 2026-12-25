@@ -1,9 +1,0 @@
-{
-  "identifier": "default",
-  "description": "Lets the main window use the file Open and Save dialogs",
-  "windows": ["main"],
-  "permissions": [
-    "core:default",
-    "dialog:default"
-  ]
-}
