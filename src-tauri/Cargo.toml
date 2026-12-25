@@ -1,6 +1,6 @@
 [package]
 name = "cheno-writer"
-version = "2.2.0"
+version = "2.3.0"
 description = "Lightweight paginated word processor (.docx, .odt, .txt)"
 authors = ["Cheno-Writer Contributors"]
 license = "MIT"
