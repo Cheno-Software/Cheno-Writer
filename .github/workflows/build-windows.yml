@@ -45,7 +45,7 @@ jobs:
       - name: Upload installer (.exe)
         uses: actions/upload-artifact@v4
         with:
-          name: cheno-writer-windows-installer
+          name: cheno-writer
           path: src-tauri/target/release/bundle/nsis/*.exe
 
       - name: Attach installer to GitHub Release (on tag push)
