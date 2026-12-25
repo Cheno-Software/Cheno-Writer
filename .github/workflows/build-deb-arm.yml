@@ -43,7 +43,7 @@ jobs:
       - name: Upload .deb artifact
         uses: actions/upload-artifact@v4
         with:
-          name: cheno-writer-rust-deb-arm64
+          name: cheno-writer-arm64
           path: src-tauri/target/release/bundle/deb/*.deb
 
       - name: Attach .deb to GitHub Release (on tag push)
